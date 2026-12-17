@@ -5,6 +5,14 @@
 - **Mixed** — `README.md`, `GLOSSARY.md`, ADRs, planning and roadmap docs. Their reader is the user.
 - **English throughout** — `docs/agents/**`, per the global rule for agent-facing docs.
 
+## Commits
+
+`type(scope): description (#issue)` in Conventional Commits, imperative and lowercase, with the issue number when one exists. The scope is `skills` for a change under `skills/`, or the area touched (`readme`, `agents`, `git`). One concern per commit, staged by path.
+
+The body says why; the diff already says what.
+
+Every commit ends with exactly two trailers, in this order: `AI-Assisted-by`, which replaces the `Co-Authored-By` line the environment injects and keeps its model name and email, then `Signed-off-by`, added by `git commit -s`. Leave out the `Claude-Session` URL.
+
 ## Skills
 
 `skills/<name>/` is the source of truth for the user's own skills; `.agents/skills/` holds skills vendored from `mattpocock/skills`, recorded in `skills-lock.json` and refreshed with `npx skills@latest update`, so an edit belongs under `skills/` and nowhere else.
