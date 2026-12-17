@@ -18,7 +18,7 @@ npx skills@latest add orcahmlee/skills -s '*' -g      # 新機器：全部裝
 npx skills@latest update -g                            # 之後更新
 ```
 
-裝好的檔案在 `~/.agents/skills/<name>/`，`~/.claude/skills/<name>` 是指過去的 symlink，來源記在 `~/.agents/.skill-lock.json`。手動 copy 進去的副本不在 lock 裡，`update` 看不到它，而且會跟這裡的版本 drift；`commit` 就這樣 drift 過一次。
+裝好的檔案在 `~/.agents/skills/<name>/`，`~/.claude/skills/<name>` 是指過去的 symlink，來源記在 `~/.agents/.skill-lock.json`。手動 copy 進去的副本不在 lock 裡，`update` 看不到它，而且會跟這裡的版本 drift。
 
 ## 新增一個 skill
 
